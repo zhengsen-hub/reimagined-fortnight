@@ -143,6 +143,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.venv-refort
 .venv-refort/
 
 # Spyder project settings
